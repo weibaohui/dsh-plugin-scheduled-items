@@ -1,5 +1,13 @@
 # dsh-plugin-scheduled-items
 
+> **⚠️ 已废弃（2026-12-25）**：本仓库是 [`@weibaohui/dsh-tasks`](https://github.com/weibaohui/dsh-tasks) 的前身，已被其取代（新包名、API、存储域、DSH 0.3 适配与后续功能均在 dsh-tasks 演进）。请改用：
+>
+> ```bash
+> dsh plugin --profile web add @weibaohui/dsh-tasks -w
+> ```
+>
+> 本仓库不再维护，建议归档。详见 issue #1。
+
 DeepSeek Harness 插件：**cron 定时事项**。每个事项包含标题、提示词、croner 表达式，可绑定一个工作区；定时或立即执行时，在一个全新的 agent 会话中提交提示词（绑定工作区时会话跑在该工作区目录下并挂到该工作区分组）。带全屏管理界面（列表 + 增删改查 + 立即执行）。
 
 ## 安装
